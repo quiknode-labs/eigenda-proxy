@@ -1,8 +1,6 @@
 module github.com/Layr-Labs/eigenda-proxy
 
-go 1.22.0
-
-toolchain go1.22.7
+go 1.25
 
 require (
 	github.com/Layr-Labs/eigenda v0.9.0-rc.3.0.20250610184531-da8095c1c9b5
@@ -116,7 +114,7 @@ require (
 	github.com/iden3/go-iden3-crypto v0.0.16 // indirect
 	github.com/ingonyama-zk/icicle/v3 v3.4.0 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.9 // indirect
 	github.com/lmittmann/tint v1.0.4 // indirect
 	github.com/lufia/plan9stats v0.0.0-20211012122336-39d0f177ccd0 // indirect
